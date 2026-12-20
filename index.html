@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guangzhou Baigengtang Trading Co., Ltd. | Personal Care &amp; Cross-Border E-Commerce</title>
+  <meta name="description" content="Guangzhou Baigengtang Trading Co., Ltd. is a cross-border e-commerce company specializing in botanical scalp care, hair care, and personal wellness products across Southeast Asia." />
+  <style>
+    :root {
+      --bg: #f7f8f6;
+      --surface: #ffffff;
+      --ink: #162621;
+      --muted: #52635d;
+      --brand: #17463a;
+      --brand-light: #e8f1ee;
+      --accent: #b8944f;
+      --border: #dfe5e2;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.65;
+    }
+    a { color: var(--brand); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .nav {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 700;
+      font-size: 18px;
+      color: var(--brand);
+    }
+    .logo-badge {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: var(--brand);
+      color: #f3e4bd;
+      display: grid;
+      place-items: center;
+      font-size: 13px;
+      letter-spacing: 0.5px;
+      border: 1.5px solid var(--accent);
+    }
+    .nav-links {
+      display: flex;
+      gap: 22px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .hero {
+      background: linear-gradient(135deg, #12362d 0%, #1d5446 100%);
+      color: #ffffff;
+      padding: 76px 24px;
+    }
+    .hero-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+    .eyebrow {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(184, 148, 79, 0.22);
+      border: 1px solid rgba(243, 228, 189, 0.35);
+      color: #f3e4bd;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-size: clamp(28px, 4.2vw, 44px);
+      line-height: 1.2;
+      max-width: 780px;
+      margin-bottom: 18px;
+    }
+    .hero p {
+      font-size: 17px;
+      color: #d6e4df;
+      max-width: 680px;
+      margin-bottom: 28px;
+    }
+    .hero-cta {
+      display: inline-block;
+      background: #f3e4bd;
+      color: #12362d;
+      font-weight: 600;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-size: 15px;
+    }
+    .hero-cta:hover { text-decoration: none; opacity: 0.94; }
+    section {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 60px 24px;
+    }
+    h2 {
+      font-size: 26px;
+      margin-bottom: 14px;
+      color: var(--brand);
+    }
+    .lead {
+      color: var(--muted);
+      max-width: 760px;
+      margin-bottom: 32px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+    }
+    .card h3 {
+      font-size: 18px;
+      margin-bottom: 8px;
+      color: var(--ink);
+    }
+    .card p {
+      font-size: 14.5px;
+      color: var(--muted);
+    }
+    .info-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+    .info-label {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--muted);
+      margin-bottom: 4px;
+      font-weight: 600;
+    }
+    .info-val {
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--ink);
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      padding: 28px 24px;
+      margin-top: 24px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .footer-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .footer-links {
+      display: flex;
+      gap: 18px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="logo" href="/">
+        <span class="logo-badge">BGT</span>
+        <span>Baigengtang Trading</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#about">About Us</a>
+        <a href="#focus">Product Focus</a>
+        <a href="#operations">Digital Operations</a>
+        <a href="#contact">Contact</a>
+        <a href="/privacy">Privacy Policy</a>
+        <a href="/terms">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="hero-inner">
+      <div class="eyebrow">Guangzhou Baigengtang Trading Co., Ltd.</div>
+      <h1>Botanical Personal Care &amp; Cross-Border E-Commerce Across Southeast Asia</h1>
+      <p>
+        We develop, source, and retail everyday scalp care, hair nourishment, and personal wellness products directly to consumers through official cross-border marketplaces in Thailand, Malaysia, Singapore, the Philippines, and Vietnam.
+      </p>
+      <a class="hero-cta" href="#contact">Contact Our Team</a>
+    </div>
+  </div>
+
+  <section id="about">
+    <h2>About Our Company</h2>
+    <p class="lead">
+      Founded in Guangzhou, China, <strong>Guangzhou Baigengtang Trading Co., Ltd.</strong> (广州百羹堂商贸有限公司) operates cross-border retail storefronts under our store identity <strong>BAIGENGTANGBEATUY</strong>. We focus on quality-checked supply chain management, localized customer service, and compliant e-commerce marketing.
+    </p>
+    <div class="grid" id="focus">
+      <div class="card">
+        <h3>Botanical Hair &amp; Scalp Care</h3>
+        <p>Lightweight scalp serums, herbal hair tonics, and gentle cleansing essentials tailored for humid tropical climates across Southeast Asia.</p>
+      </div>
+      <div class="card">
+        <h3>Southeast Asia Retail Operations</h3>
+        <p>Direct cross-border fulfillment supporting five regional marketplaces — Thailand, Malaysia, Singapore, the Philippines, and Vietnam — backed by centralized Guangzhou warehousing.</p>
+      </div>
+      <div class="card" id="operations">
+        <h3>Internal E-Commerce &amp; Ads Tooling</h3>
+        <p>We operate proprietary internal-only software (<strong>Baigengtang Ads Manager</strong>) to synchronize campaign performance reporting, manage our own video creative assets, and optimize advertising budgets exclusively for our own company-owned storefronts and ad accounts.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" style="padding-top: 12px;">
+    <h2>Corporate &amp; Contact Information</h2>
+    <p class="lead">For business inquiries, platform compliance verification, or technical support regarding our internal marketing integrations, please reach out directly via our official corporate email.</p>
+    <div class="info-box">
+      <div>
+        <div class="info-label">Legal Entity Name</div>
+        <div class="info-val">Guangzhou Baigengtang Trading Co., Ltd.<br />广州百羹堂商贸有限公司</div>
+      </div>
+      <div>
+        <div class="info-label">Official Corporate Email</div>
+        <div class="info-val"><a href="mailto:yangya@benyuanyangsheng.online">yangya@benyuanyangsheng.online</a></div>
+      </div>
+      <div>
+        <div class="info-label">Registered Office</div>
+        <div class="info-val">Room 205-E505, Building F, No. 53 Congyun Road, Huangshi Street, Baiyun District, Guangzhou, Guangdong, China</div>
+      </div>
+      <div>
+        <div class="info-label">Primary Markets</div>
+        <div class="info-val">Thailand, Malaysia, Singapore, Philippines, Vietnam</div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div>&copy; 2026 Guangzhou Baigengtang Trading Co., Ltd. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="/privacy">Privacy Policy</a>
+        <a href="/terms">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
